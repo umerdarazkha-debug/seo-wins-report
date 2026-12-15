@@ -1,0 +1,15 @@
+# your exports and reports stay local
+report/
+reports/
+*.csv
+!examples/*.csv
+
+# secrets
+.env
+.env.*
+
+# python / os
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

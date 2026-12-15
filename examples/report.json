@@ -1,0 +1,1508 @@
+{
+  "version": "1.0.0",
+  "title": "Example scheduler: SEO wins",
+  "windows": {
+    "before": "Jan to Feb",
+    "after": "Mar to Apr"
+  },
+  "verdict": "Pages we worked on: impressions 7,373 to 14,557 (+97%), clicks 49 to 234 (+378%). Untouched pages: \u22123%.",
+  "right_page_inferred": false,
+  "pages": {
+    "all": 13,
+    "fixed": [
+      "https://example.com/blog/booking-page-examples/",
+      "https://example.com/blog/meeting-scheduler-guide/",
+      "https://example.com/blog/reduce-no-shows/",
+      "https://example.com/blog/team-availability-calendar/",
+      "https://example.com/blog/time-zone-meeting-planner/"
+    ],
+    "untouched": [
+      "https://example.com/",
+      "https://example.com/blog/calendar-sync-tips/",
+      "https://example.com/blog/interview-scheduling/",
+      "https://example.com/blog/meeting-scheduler-guide",
+      "https://example.com/blog/remote-team-rituals/",
+      "https://example.com/features/group-polls/",
+      "https://example.com/features/reminders/",
+      "https://example.com/pricing/"
+    ]
+  },
+  "fixes": [
+    {
+      "date": "2026-02-09",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "what": "Rewrote the intro and headings around the search"
+    },
+    {
+      "date": "2026-02-12",
+      "page": "https://example.com/blog/time-zone-meeting-planner/",
+      "what": "Added a comparison table and a worked example"
+    },
+    {
+      "date": "2026-02-19",
+      "page": "https://example.com/blog/team-availability-calendar/",
+      "what": "Merged two thin posts and fixed internal links"
+    },
+    {
+      "date": "2026-02-23",
+      "page": "https://example.com/blog/booking-page-examples/",
+      "what": "Rewrote title and meta description"
+    },
+    {
+      "date": "2026-03-02",
+      "page": "https://example.com/blog/reduce-no-shows/",
+      "what": "Added reminder templates and a short FAQ"
+    }
+  ],
+  "url_variants_kept_separate": [
+    [
+      "https://example.com/blog/meeting-scheduler-guide",
+      "https://example.com/blog/meeting-scheduler-guide/"
+    ]
+  ],
+  "groups": {
+    "all": {
+      "pages": 13,
+      "clicks": {
+        "before": 389.0,
+        "after": 743.0,
+        "growth": 0.910025706940874,
+        "median_growth": 0.7955555555555556,
+        "median_pages": 12,
+        "biggest_page": "https://example.com/",
+        "biggest_gain": 158.0,
+        "before_without_biggest": 164.0,
+        "after_without_biggest": 360.0,
+        "growth_without_biggest": 1.1951219512195121,
+        "median_growth_without_biggest": 0.8888888888888888
+      },
+      "impressions": {
+        "before": 14363.0,
+        "after": 21319.0,
+        "growth": 0.484299937338996,
+        "median_growth": 0.1367460865046012,
+        "median_pages": 12,
+        "biggest_page": "https://example.com/blog/meeting-scheduler-guide/",
+        "biggest_gain": 2700.0,
+        "before_without_biggest": 12970.0,
+        "after_without_biggest": 17226.0,
+        "growth_without_biggest": 0.328141865844256,
+        "median_growth_without_biggest": 0.062082777036048066
+      }
+    },
+    "fixed": {
+      "pages": 5,
+      "clicks": {
+        "before": 49.0,
+        "after": 234.0,
+        "growth": 3.7755102040816326,
+        "median_growth": 2.764705882352941,
+        "median_pages": 5,
+        "biggest_page": "https://example.com/blog/meeting-scheduler-guide/",
+        "biggest_gain": 55.0,
+        "before_without_biggest": 43.0,
+        "after_without_biggest": 173.0,
+        "growth_without_biggest": 3.0232558139534884,
+        "median_growth_without_biggest": 2.4180672268907566
+      },
+      "impressions": {
+        "before": 7373.0,
+        "after": 14557.0,
+        "growth": 0.9743659297436593,
+        "median_growth": 1.0486947791164658,
+        "median_pages": 5,
+        "biggest_page": "https://example.com/blog/meeting-scheduler-guide/",
+        "biggest_gain": 2700.0,
+        "before_without_biggest": 5980.0,
+        "after_without_biggest": 10464.0,
+        "growth_without_biggest": 0.7498327759197324,
+        "median_growth_without_biggest": 0.7827922589017637
+      }
+    },
+    "untouched": {
+      "pages": 8,
+      "clicks": {
+        "before": 340.0,
+        "after": 509.0,
+        "growth": 0.4970588235294118,
+        "median_growth": -0.06666666666666667,
+        "median_pages": 7,
+        "biggest_page": "https://example.com/",
+        "biggest_gain": 158.0,
+        "before_without_biggest": 115.0,
+        "after_without_biggest": 126.0,
+        "growth_without_biggest": 0.09565217391304348,
+        "median_growth_without_biggest": -0.075
+      },
+      "impressions": {
+        "before": 6990.0,
+        "after": 6762.0,
+        "growth": -0.03261802575107296,
+        "median_growth": -0.0679304897314376,
+        "median_pages": 7,
+        "biggest_page": "https://example.com/blog/remote-team-rituals/",
+        "biggest_gain": 126.0,
+        "before_without_biggest": 6394.0,
+        "after_without_biggest": 6040.0,
+        "growth_without_biggest": -0.055364404128870816,
+        "median_growth_without_biggest": -0.07796524486571879
+      }
+    }
+  },
+  "questions": [
+    {
+      "question": "Is it just one page?",
+      "answer": "The biggest page brings 38% of the gain (2,700 of 7,184 extra impressions). Without it, the pages we worked on went from 5,980 to 10,464 (+75%). The gain is spread across pages."
+    },
+    {
+      "question": "What about clicks?",
+      "answer": "Clicks on the pages we worked on went from 49 to 234 (+378%), next to impressions from 7,373 to 14,557 (+97%). Click rate moved from 0.7% to 1.6%."
+    },
+    {
+      "question": "Was it seasonal?",
+      "answer": "Untouched pages: impressions \u22123% (6,990 to 6,762), clicks +50%. Fixed pages: impressions +97%, clicks +378%. Fixed pages grew 101 points more than pages we left alone. Seasonality and site wide changes show up in both groups, so that gap is the part the work can claim."
+    }
+  ],
+  "searches_on_right_page": [
+    {
+      "query": "meeting scheduling tips",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 584.0,
+      "impr_after": 1654.0,
+      "clicks_before": 1.0,
+      "clicks_after": 13.0,
+      "pos_before": 20.4,
+      "pos_after": 16.9,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1654.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "how to schedule a meeting",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 435.0,
+      "impr_after": 1336.0,
+      "clicks_before": 3.0,
+      "clicks_after": 33.0,
+      "pos_before": 11.4,
+      "pos_after": 8.3,
+      "share_before": 0.6580937972768532,
+      "share_after": 0.9674149167270094,
+      "total_after": 1381.0,
+      "other_pages_after": [
+        "https://example.com/blog/interview-scheduling/"
+      ]
+    },
+    {
+      "query": "shared team calendar",
+      "page": "https://example.com/blog/team-availability-calendar/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 816.0,
+      "impr_after": 1655.0,
+      "clicks_before": 6.0,
+      "clicks_after": 13.0,
+      "pos_before": 20.0,
+      "pos_after": 16.6,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1655.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "see team availability",
+      "page": "https://example.com/blog/team-availability-calendar/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 616.0,
+      "impr_after": 1264.0,
+      "clicks_before": 4.0,
+      "clicks_after": 21.0,
+      "pos_before": 12.1,
+      "pos_after": 9.5,
+      "share_before": 0.8403819918144612,
+      "share_after": 0.976061776061776,
+      "total_after": 1295.0,
+      "other_pages_after": [
+        "https://example.com/blog/calendar-sync-tips/"
+      ]
+    },
+    {
+      "query": "team availability calendar",
+      "page": "https://example.com/blog/team-availability-calendar/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 560.0,
+      "impr_after": 1162.0,
+      "clicks_before": 4.0,
+      "clicks_after": 9.0,
+      "pos_before": 12.9,
+      "pos_after": 10.7,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1162.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "meeting time across time zones",
+      "page": "https://example.com/blog/time-zone-meeting-planner/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 437.0,
+      "impr_after": 983.0,
+      "clicks_before": 3.0,
+      "clicks_after": 39.0,
+      "pos_before": 10.6,
+      "pos_after": 6.2,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 983.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "time zone meeting planner",
+      "page": "https://example.com/blog/time-zone-meeting-planner/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 441.0,
+      "impr_after": 877.0,
+      "clicks_before": 3.0,
+      "clicks_after": 7.0,
+      "pos_before": 17.4,
+      "pos_after": 13.0,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 877.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "meeting scheduler",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 180.0,
+      "impr_after": 610.0,
+      "clicks_before": 1.0,
+      "clicks_after": 12.0,
+      "pos_before": 12.2,
+      "pos_after": 8.6,
+      "share_before": 0.42857142857142855,
+      "share_after": 0.8221024258760108,
+      "total_after": 742.0,
+      "other_pages_after": [
+        "https://example.com/blog/meeting-scheduler-guide",
+        "https://example.com/features/group-polls/"
+      ]
+    },
+    {
+      "query": "online booking page",
+      "page": "https://example.com/blog/booking-page-examples/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 736.0,
+      "impr_after": 1131.0,
+      "clicks_before": 5.0,
+      "clicks_after": 9.0,
+      "pos_before": 18.1,
+      "pos_after": 14.1,
+      "share_before": 0.7871657754010695,
+      "share_after": 0.9699828473413379,
+      "total_after": 1166.0,
+      "other_pages_after": [
+        "https://example.com/pricing/"
+      ]
+    },
+    {
+      "query": "appointment booking page design",
+      "page": "https://example.com/blog/booking-page-examples/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 660.0,
+      "impr_after": 1013.0,
+      "clicks_before": 11.0,
+      "clicks_after": 50.0,
+      "pos_before": 9.6,
+      "pos_after": 5.0,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1013.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "best meeting scheduler app",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 194.0,
+      "impr_after": 493.0,
+      "clicks_before": 1.0,
+      "clicks_after": 3.0,
+      "pos_before": 15.6,
+      "pos_after": 12.2,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 493.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "appointment reminder text",
+      "page": "https://example.com/blog/reduce-no-shows/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 877.0,
+      "impr_after": 1167.0,
+      "clicks_before": 2.0,
+      "clicks_after": 9.0,
+      "pos_before": 20.699999999999996,
+      "pos_after": 16.6,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1167.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "scheduler pricing",
+      "page": "https://example.com/pricing/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 860.0,
+      "impr_after": 1035.0,
+      "clicks_before": 6.0,
+      "clicks_after": 17.0,
+      "pos_before": 11.0,
+      "pos_after": 10.4,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1035.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "world clock meeting planner",
+      "page": "https://example.com/blog/time-zone-meeting-planner/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 180.0,
+      "impr_after": 339.0,
+      "clicks_before": 1.0,
+      "clicks_after": 6.0,
+      "pos_before": 11.3,
+      "pos_after": 9.5,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 339.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "reduce no shows",
+      "page": "https://example.com/blog/reduce-no-shows/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 484.0,
+      "impr_after": 637.0,
+      "clicks_before": 3.0,
+      "clicks_after": 5.0,
+      "pos_before": 16.8,
+      "pos_after": 12.4,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 637.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "calendar sync not working",
+      "page": "https://example.com/blog/calendar-sync-tips/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 610.0,
+      "impr_after": 742.0,
+      "clicks_before": 4.0,
+      "clicks_after": 5.0,
+      "pos_before": 12.9,
+      "pos_after": 12.900000000000002,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 742.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "remote team rituals",
+      "page": "https://example.com/blog/remote-team-rituals/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 596.0,
+      "impr_after": 722.0,
+      "clicks_before": 23.0,
+      "clicks_after": 21.0,
+      "pos_before": 5.7,
+      "pos_after": 6.9,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 722.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "booking page examples",
+      "page": "https://example.com/blog/booking-page-examples/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 173.0,
+      "impr_after": 236.0,
+      "clicks_before": 1.0,
+      "clicks_after": 5.0,
+      "pos_before": 11.5,
+      "pos_after": 8.5,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 236.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "sync two calendars",
+      "page": "https://example.com/blog/calendar-sync-tips/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 771.0,
+      "impr_after": 818.0,
+      "clicks_before": 6.0,
+      "clicks_after": 6.0,
+      "pos_before": 13.4,
+      "pos_after": 13.6,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 818.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "group poll for meeting time",
+      "page": "https://example.com/features/group-polls/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 453.0,
+      "impr_after": 489.0,
+      "clicks_before": 9.0,
+      "clicks_after": 9.0,
+      "pos_before": 9.4,
+      "pos_after": 8.8,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 489.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "interview scheduling template",
+      "page": "https://example.com/blog/interview-scheduling/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 785.0,
+      "impr_after": 755.0,
+      "clicks_before": 39.0,
+      "clicks_after": 52.0,
+      "pos_before": 5.4,
+      "pos_after": 4.2,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 755.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "automatic meeting reminders",
+      "page": "https://example.com/features/reminders/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 633.0,
+      "impr_after": 590.0,
+      "clicks_before": 15.0,
+      "clicks_after": 14.0,
+      "pos_before": 8.4,
+      "pos_after": 8.4,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 590.0,
+      "other_pages_after": []
+    },
+    {
+      "query": "example scheduler",
+      "page": "https://example.com/",
+      "brand": true,
+      "fixed": false,
+      "impr_before": 1500.0,
+      "impr_after": 1368.0,
+      "clicks_before": 225.0,
+      "clicks_after": 383.0,
+      "pos_before": 1.6,
+      "pos_after": 1.0,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1368.0,
+      "other_pages_after": []
+    }
+  ],
+  "top20": [
+    {
+      "query": "shared team calendar",
+      "page": "https://example.com/blog/team-availability-calendar/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 816.0,
+      "impr_after": 1655.0,
+      "clicks_before": 6.0,
+      "clicks_after": 13.0,
+      "pos_before": 20.0,
+      "pos_after": 16.6,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1655.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 744.0,
+          "share": 0.4500907441016334
+        },
+        {
+          "country": "GBR",
+          "impressions": 331.0,
+          "share": 0.20024198427102238
+        },
+        {
+          "country": "IND",
+          "impressions": 248.0,
+          "share": 0.1500302480338778
+        }
+      ]
+    },
+    {
+      "query": "meeting scheduling tips",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 584.0,
+      "impr_after": 1654.0,
+      "clicks_before": 1.0,
+      "clicks_after": 13.0,
+      "pos_before": 20.4,
+      "pos_after": 16.9,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1654.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 744.0,
+          "share": 0.45036319612590797
+        },
+        {
+          "country": "GBR",
+          "impressions": 330.0,
+          "share": 0.19975786924939468
+        },
+        {
+          "country": "IND",
+          "impressions": 248.0,
+          "share": 0.15012106537530268
+        }
+      ]
+    },
+    {
+      "query": "how to schedule a meeting",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 435.0,
+      "impr_after": 1336.0,
+      "clicks_before": 3.0,
+      "clicks_after": 33.0,
+      "pos_before": 11.4,
+      "pos_after": 8.3,
+      "share_before": 0.6580937972768532,
+      "share_after": 0.9674149167270094,
+      "total_after": 1381.0,
+      "other_pages_after": [
+        "https://example.com/blog/interview-scheduling/"
+      ],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 601.0,
+          "share": 0.4505247376311844
+        },
+        {
+          "country": "GBR",
+          "impressions": 267.0,
+          "share": 0.20014992503748125
+        },
+        {
+          "country": "IND",
+          "impressions": 200.0,
+          "share": 0.14992503748125938
+        }
+      ]
+    },
+    {
+      "query": "see team availability",
+      "page": "https://example.com/blog/team-availability-calendar/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 616.0,
+      "impr_after": 1264.0,
+      "clicks_before": 4.0,
+      "clicks_after": 21.0,
+      "pos_before": 12.1,
+      "pos_after": 9.5,
+      "share_before": 0.8403819918144612,
+      "share_after": 0.976061776061776,
+      "total_after": 1295.0,
+      "other_pages_after": [
+        "https://example.com/blog/calendar-sync-tips/"
+      ],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 568.0,
+          "share": 0.45043616177636797
+        },
+        {
+          "country": "GBR",
+          "impressions": 252.0,
+          "share": 0.1998413957176844
+        },
+        {
+          "country": "IND",
+          "impressions": 189.0,
+          "share": 0.14988104678826328
+        }
+      ]
+    },
+    {
+      "query": "appointment reminder text",
+      "page": "https://example.com/blog/reduce-no-shows/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 877.0,
+      "impr_after": 1167.0,
+      "clicks_before": 2.0,
+      "clicks_after": 9.0,
+      "pos_before": 20.699999999999996,
+      "pos_after": 16.6,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1167.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 525.0,
+          "share": 0.45064377682403434
+        },
+        {
+          "country": "GBR",
+          "impressions": 233.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 175.0,
+          "share": 0.15021459227467812
+        }
+      ]
+    },
+    {
+      "query": "team availability calendar",
+      "page": "https://example.com/blog/team-availability-calendar/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 560.0,
+      "impr_after": 1162.0,
+      "clicks_before": 4.0,
+      "clicks_after": 9.0,
+      "pos_before": 12.9,
+      "pos_after": 10.7,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1162.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 522.0,
+          "share": 0.45
+        },
+        {
+          "country": "GBR",
+          "impressions": 232.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 174.0,
+          "share": 0.15
+        }
+      ]
+    },
+    {
+      "query": "online booking page",
+      "page": "https://example.com/blog/booking-page-examples/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 736.0,
+      "impr_after": 1131.0,
+      "clicks_before": 5.0,
+      "clicks_after": 9.0,
+      "pos_before": 18.1,
+      "pos_after": 14.1,
+      "share_before": 0.7871657754010695,
+      "share_after": 0.9699828473413379,
+      "total_after": 1166.0,
+      "other_pages_after": [
+        "https://example.com/pricing/"
+      ],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 508.0,
+          "share": 0.449955713020372
+        },
+        {
+          "country": "GBR",
+          "impressions": 226.0,
+          "share": 0.20017714791851196
+        },
+        {
+          "country": "IND",
+          "impressions": 169.0,
+          "share": 0.14968999114260406
+        }
+      ]
+    },
+    {
+      "query": "scheduler pricing",
+      "page": "https://example.com/pricing/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 860.0,
+      "impr_after": 1035.0,
+      "clicks_before": 6.0,
+      "clicks_after": 17.0,
+      "pos_before": 11.0,
+      "pos_after": 10.4,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1035.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 465.0,
+          "share": 0.45014520813165537
+        },
+        {
+          "country": "GBR",
+          "impressions": 207.0,
+          "share": 0.20038722168441434
+        },
+        {
+          "country": "IND",
+          "impressions": 155.0,
+          "share": 0.15004840271055178
+        }
+      ]
+    },
+    {
+      "query": "appointment booking page design",
+      "page": "https://example.com/blog/booking-page-examples/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 660.0,
+      "impr_after": 1013.0,
+      "clicks_before": 11.0,
+      "clicks_after": 50.0,
+      "pos_before": 9.6,
+      "pos_after": 5.0,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1013.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 455.0,
+          "share": 0.4504950495049505
+        },
+        {
+          "country": "GBR",
+          "impressions": 202.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 151.0,
+          "share": 0.1495049504950495
+        }
+      ]
+    },
+    {
+      "query": "meeting time across time zones",
+      "page": "https://example.com/blog/time-zone-meeting-planner/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 437.0,
+      "impr_after": 983.0,
+      "clicks_before": 3.0,
+      "clicks_after": 39.0,
+      "pos_before": 10.6,
+      "pos_after": 6.2,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 983.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 442.0,
+          "share": 0.4505606523955148
+        },
+        {
+          "country": "GBR",
+          "impressions": 196.0,
+          "share": 0.199796126401631
+        },
+        {
+          "country": "IND",
+          "impressions": 147.0,
+          "share": 0.14984709480122324
+        }
+      ]
+    },
+    {
+      "query": "time zone meeting planner",
+      "page": "https://example.com/blog/time-zone-meeting-planner/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 441.0,
+      "impr_after": 877.0,
+      "clicks_before": 3.0,
+      "clicks_after": 7.0,
+      "pos_before": 17.4,
+      "pos_after": 13.0,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 877.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 394.0,
+          "share": 0.45080091533180777
+        },
+        {
+          "country": "GBR",
+          "impressions": 175.0,
+          "share": 0.20022883295194507
+        },
+        {
+          "country": "IND",
+          "impressions": 131.0,
+          "share": 0.14988558352402745
+        }
+      ]
+    },
+    {
+      "query": "sync two calendars",
+      "page": "https://example.com/blog/calendar-sync-tips/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 771.0,
+      "impr_after": 818.0,
+      "clicks_before": 6.0,
+      "clicks_after": 6.0,
+      "pos_before": 13.4,
+      "pos_after": 13.6,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 818.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 368.0,
+          "share": 0.45153374233128835
+        },
+        {
+          "country": "GBR",
+          "impressions": 163.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 122.0,
+          "share": 0.14969325153374233
+        }
+      ]
+    },
+    {
+      "query": "interview scheduling template",
+      "page": "https://example.com/blog/interview-scheduling/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 785.0,
+      "impr_after": 755.0,
+      "clicks_before": 39.0,
+      "clicks_after": 52.0,
+      "pos_before": 5.4,
+      "pos_after": 4.2,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 755.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 339.0,
+          "share": 0.450199203187251
+        },
+        {
+          "country": "GBR",
+          "impressions": 151.0,
+          "share": 0.20053120849933598
+        },
+        {
+          "country": "IND",
+          "impressions": 113.0,
+          "share": 0.150066401062417
+        }
+      ]
+    },
+    {
+      "query": "calendar sync not working",
+      "page": "https://example.com/blog/calendar-sync-tips/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 610.0,
+      "impr_after": 742.0,
+      "clicks_before": 4.0,
+      "clicks_after": 5.0,
+      "pos_before": 12.9,
+      "pos_after": 12.900000000000002,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 742.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 333.0,
+          "share": 0.45
+        },
+        {
+          "country": "GBR",
+          "impressions": 148.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 111.0,
+          "share": 0.15
+        }
+      ]
+    },
+    {
+      "query": "remote team rituals",
+      "page": "https://example.com/blog/remote-team-rituals/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 596.0,
+      "impr_after": 722.0,
+      "clicks_before": 23.0,
+      "clicks_after": 21.0,
+      "pos_before": 5.7,
+      "pos_after": 6.9,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 722.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 324.0,
+          "share": 0.45
+        },
+        {
+          "country": "GBR",
+          "impressions": 144.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 108.0,
+          "share": 0.15
+        }
+      ]
+    },
+    {
+      "query": "reduce no shows",
+      "page": "https://example.com/blog/reduce-no-shows/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 484.0,
+      "impr_after": 637.0,
+      "clicks_before": 3.0,
+      "clicks_after": 5.0,
+      "pos_before": 16.8,
+      "pos_after": 12.4,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 637.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 286.0,
+          "share": 0.45110410094637227
+        },
+        {
+          "country": "GBR",
+          "impressions": 127.0,
+          "share": 0.20031545741324921
+        },
+        {
+          "country": "IND",
+          "impressions": 95.0,
+          "share": 0.1498422712933754
+        }
+      ]
+    },
+    {
+      "query": "meeting scheduler",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 180.0,
+      "impr_after": 610.0,
+      "clicks_before": 1.0,
+      "clicks_after": 12.0,
+      "pos_before": 12.2,
+      "pos_after": 8.6,
+      "share_before": 0.42857142857142855,
+      "share_after": 0.8221024258760108,
+      "total_after": 742.0,
+      "other_pages_after": [
+        "https://example.com/blog/meeting-scheduler-guide",
+        "https://example.com/features/group-polls/"
+      ],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 274.0,
+          "share": 0.44991789819376027
+        },
+        {
+          "country": "GBR",
+          "impressions": 122.0,
+          "share": 0.20032840722495895
+        },
+        {
+          "country": "IND",
+          "impressions": 91.0,
+          "share": 0.14942528735632185
+        }
+      ]
+    },
+    {
+      "query": "automatic meeting reminders",
+      "page": "https://example.com/features/reminders/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 633.0,
+      "impr_after": 590.0,
+      "clicks_before": 15.0,
+      "clicks_after": 14.0,
+      "pos_before": 8.4,
+      "pos_after": 8.4,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 590.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 265.0,
+          "share": 0.44991511035653653
+        },
+        {
+          "country": "GBR",
+          "impressions": 118.0,
+          "share": 0.200339558573854
+        },
+        {
+          "country": "IND",
+          "impressions": 88.0,
+          "share": 0.1494057724957555
+        }
+      ]
+    },
+    {
+      "query": "best meeting scheduler app",
+      "page": "https://example.com/blog/meeting-scheduler-guide/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 194.0,
+      "impr_after": 493.0,
+      "clicks_before": 1.0,
+      "clicks_after": 3.0,
+      "pos_before": 15.6,
+      "pos_after": 12.2,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 493.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 221.0,
+          "share": 0.45102040816326533
+        },
+        {
+          "country": "GBR",
+          "impressions": 98.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 73.0,
+          "share": 0.1489795918367347
+        }
+      ]
+    },
+    {
+      "query": "group poll for meeting time",
+      "page": "https://example.com/features/group-polls/",
+      "brand": false,
+      "fixed": false,
+      "impr_before": 453.0,
+      "impr_after": 489.0,
+      "clicks_before": 9.0,
+      "clicks_after": 9.0,
+      "pos_before": 9.4,
+      "pos_after": 8.8,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 489.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 220.0,
+          "share": 0.45267489711934156
+        },
+        {
+          "country": "GBR",
+          "impressions": 97.0,
+          "share": 0.19958847736625515
+        },
+        {
+          "country": "IND",
+          "impressions": 73.0,
+          "share": 0.15020576131687244
+        }
+      ]
+    },
+    {
+      "query": "world clock meeting planner",
+      "page": "https://example.com/blog/time-zone-meeting-planner/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 180.0,
+      "impr_after": 339.0,
+      "clicks_before": 1.0,
+      "clicks_after": 6.0,
+      "pos_before": 11.3,
+      "pos_after": 9.5,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 339.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 152.0,
+          "share": 0.4537313432835821
+        },
+        {
+          "country": "GBR",
+          "impressions": 67.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 50.0,
+          "share": 0.14925373134328357
+        }
+      ]
+    },
+    {
+      "query": "booking page examples",
+      "page": "https://example.com/blog/booking-page-examples/",
+      "brand": false,
+      "fixed": true,
+      "impr_before": 173.0,
+      "impr_after": 236.0,
+      "clicks_before": 1.0,
+      "clicks_after": 5.0,
+      "pos_before": 11.5,
+      "pos_after": 8.5,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 236.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 106.0,
+          "share": 0.452991452991453
+        },
+        {
+          "country": "GBR",
+          "impressions": 47.0,
+          "share": 0.20085470085470086
+        },
+        {
+          "country": "IND",
+          "impressions": 35.0,
+          "share": 0.14957264957264957
+        }
+      ]
+    },
+    {
+      "query": "example scheduler",
+      "page": "https://example.com/",
+      "brand": true,
+      "fixed": false,
+      "impr_before": 1500.0,
+      "impr_after": 1368.0,
+      "clicks_before": 225.0,
+      "clicks_after": 383.0,
+      "pos_before": 1.6,
+      "pos_after": 1.0,
+      "share_before": 1.0,
+      "share_after": 1.0,
+      "total_after": 1368.0,
+      "other_pages_after": [],
+      "countries": [
+        {
+          "country": "USA",
+          "impressions": 615.0,
+          "share": 0.45054945054945056
+        },
+        {
+          "country": "GBR",
+          "impressions": 273.0,
+          "share": 0.2
+        },
+        {
+          "country": "IND",
+          "impressions": 205.0,
+          "share": 0.15018315018315018
+        }
+      ]
+    }
+  ],
+  "top20_counts": {
+    "before": 20,
+    "after": 22,
+    "target": 30
+  },
+  "weekly": {
+    "weeks": [
+      "2026-01-05",
+      "2026-01-12",
+      "2026-01-19",
+      "2026-01-26",
+      "2026-02-02",
+      "2026-02-09",
+      "2026-02-16",
+      "2026-02-23",
+      "2026-03-02",
+      "2026-03-09",
+      "2026-03-16",
+      "2026-03-23",
+      "2026-03-30",
+      "2026-04-06",
+      "2026-04-13",
+      "2026-04-20"
+    ],
+    "series": {
+      "fixed": [
+        {
+          "week": "2026-01-05",
+          "clicks": 15.0,
+          "impressions": 1144.0
+        },
+        {
+          "week": "2026-01-12",
+          "clicks": 16.0,
+          "impressions": 1150.0
+        },
+        {
+          "week": "2026-01-19",
+          "clicks": 14.0,
+          "impressions": 1084.0
+        },
+        {
+          "week": "2026-01-26",
+          "clicks": 14.0,
+          "impressions": 1098.0
+        },
+        {
+          "week": "2026-02-02",
+          "clicks": 18.0,
+          "impressions": 1154.0
+        },
+        {
+          "week": "2026-02-09",
+          "clicks": 15.0,
+          "impressions": 1167.0
+        },
+        {
+          "week": "2026-02-16",
+          "clicks": 21.0,
+          "impressions": 1251.0
+        },
+        {
+          "week": "2026-02-23",
+          "clicks": 27.0,
+          "impressions": 1396.0
+        },
+        {
+          "week": "2026-03-02",
+          "clicks": 28.0,
+          "impressions": 1569.0
+        },
+        {
+          "week": "2026-03-09",
+          "clicks": 29.0,
+          "impressions": 1677.0
+        },
+        {
+          "week": "2026-03-16",
+          "clicks": 31.0,
+          "impressions": 1759.0
+        },
+        {
+          "week": "2026-03-23",
+          "clicks": 33.0,
+          "impressions": 1769.0
+        },
+        {
+          "week": "2026-03-30",
+          "clicks": 33.0,
+          "impressions": 1753.0
+        },
+        {
+          "week": "2026-04-06",
+          "clicks": 31.0,
+          "impressions": 1760.0
+        },
+        {
+          "week": "2026-04-13",
+          "clicks": 31.0,
+          "impressions": 1750.0
+        },
+        {
+          "week": "2026-04-20",
+          "clicks": 32.0,
+          "impressions": 1734.0
+        }
+      ],
+      "untouched": [
+        {
+          "week": "2026-01-05",
+          "clicks": 49.0,
+          "impressions": 2544.0
+        },
+        {
+          "week": "2026-01-12",
+          "clicks": 46.0,
+          "impressions": 2521.0
+        },
+        {
+          "week": "2026-01-19",
+          "clicks": 51.0,
+          "impressions": 2577.0
+        },
+        {
+          "week": "2026-01-26",
+          "clicks": 50.0,
+          "impressions": 2624.0
+        },
+        {
+          "week": "2026-02-02",
+          "clicks": 50.0,
+          "impressions": 2539.0
+        },
+        {
+          "week": "2026-02-09",
+          "clicks": 50.0,
+          "impressions": 2508.0
+        },
+        {
+          "week": "2026-02-16",
+          "clicks": 53.0,
+          "impressions": 2588.0
+        },
+        {
+          "week": "2026-02-23",
+          "clicks": 48.0,
+          "impressions": 2531.0
+        },
+        {
+          "week": "2026-03-02",
+          "clicks": 48.0,
+          "impressions": 2502.0
+        },
+        {
+          "week": "2026-03-09",
+          "clicks": 55.0,
+          "impressions": 2613.0
+        },
+        {
+          "week": "2026-03-16",
+          "clicks": 50.0,
+          "impressions": 2509.0
+        },
+        {
+          "week": "2026-03-23",
+          "clicks": 55.0,
+          "impressions": 2660.0
+        },
+        {
+          "week": "2026-03-30",
+          "clicks": 54.0,
+          "impressions": 2650.0
+        },
+        {
+          "week": "2026-04-06",
+          "clicks": 53.0,
+          "impressions": 2627.0
+        },
+        {
+          "week": "2026-04-13",
+          "clicks": 48.0,
+          "impressions": 2561.0
+        },
+        {
+          "week": "2026-04-20",
+          "clicks": 55.0,
+          "impressions": 2558.0
+        }
+      ]
+    }
+  },
+  "estimate": null,
+  "notes": []
+}

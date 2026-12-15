@@ -1,0 +1,29 @@
+query,page,clicks,impressions,position
+example scheduler,https://example.com/,383,1368,1.0
+meeting scheduler,https://example.com/blog/meeting-scheduler-guide/,12,610,8.6
+meeting scheduler,https://example.com/features/group-polls/,0,42,14.2
+how to schedule a meeting,https://example.com/blog/meeting-scheduler-guide/,33,1336,8.3
+how to schedule a meeting,https://example.com/blog/interview-scheduling/,0,45,9.9
+meeting scheduling tips,https://example.com/blog/meeting-scheduler-guide/,13,1654,16.9
+best meeting scheduler app,https://example.com/blog/meeting-scheduler-guide/,3,493,12.2
+time zone meeting planner,https://example.com/blog/time-zone-meeting-planner/,7,877,13.0
+meeting time across time zones,https://example.com/blog/time-zone-meeting-planner/,39,983,6.2
+world clock meeting planner,https://example.com/blog/time-zone-meeting-planner/,6,339,9.5
+team availability calendar,https://example.com/blog/team-availability-calendar/,9,1162,10.7
+see team availability,https://example.com/blog/team-availability-calendar/,21,1264,9.5
+see team availability,https://example.com/blog/calendar-sync-tips/,0,31,14.5
+shared team calendar,https://example.com/blog/team-availability-calendar/,13,1655,16.6
+booking page examples,https://example.com/blog/booking-page-examples/,5,236,8.5
+online booking page,https://example.com/blog/booking-page-examples/,9,1131,14.1
+online booking page,https://example.com/pricing/,0,35,9.8
+appointment booking page design,https://example.com/blog/booking-page-examples/,50,1013,5.0
+reduce no shows,https://example.com/blog/reduce-no-shows/,5,637,12.4
+appointment reminder text,https://example.com/blog/reduce-no-shows/,9,1167,16.6
+scheduler pricing,https://example.com/pricing/,17,1035,10.4
+calendar sync not working,https://example.com/blog/calendar-sync-tips/,5,742,12.9
+sync two calendars,https://example.com/blog/calendar-sync-tips/,6,818,13.6
+remote team rituals,https://example.com/blog/remote-team-rituals/,21,722,6.9
+interview scheduling template,https://example.com/blog/interview-scheduling/,52,755,4.2
+group poll for meeting time,https://example.com/features/group-polls/,9,489,8.8
+automatic meeting reminders,https://example.com/features/reminders/,14,590,8.4
+meeting scheduler,https://example.com/blog/meeting-scheduler-guide,2,90,14.0

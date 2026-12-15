@@ -1,0 +1,116 @@
+query,page,country,clicks,impressions,position
+example scheduler,https://example.com/,USA,172,615,1.2
+example scheduler,https://example.com/,GBR,76,273,1.8
+example scheduler,https://example.com/,IND,57,205,0.4
+example scheduler,https://example.com/,CAN,38,136,0.2
+example scheduler,https://example.com/,AUS,38,136,0.8
+meeting scheduler,https://example.com/blog/meeting-scheduler-guide/,USA,5,274,8.4
+meeting scheduler,https://example.com/blog/meeting-scheduler-guide/,GBR,2,122,9.6
+meeting scheduler,https://example.com/blog/meeting-scheduler-guide/,IND,1,91,7.7
+meeting scheduler,https://example.com/blog/meeting-scheduler-guide/,CAN,1,61,9.3
+meeting scheduler,https://example.com/blog/meeting-scheduler-guide/,AUS,1,61,8.2
+how to schedule a meeting,https://example.com/blog/meeting-scheduler-guide/,USA,15,601,8.8
+how to schedule a meeting,https://example.com/blog/meeting-scheduler-guide/,GBR,6,267,8.5
+how to schedule a meeting,https://example.com/blog/meeting-scheduler-guide/,IND,5,200,8.6
+how to schedule a meeting,https://example.com/blog/meeting-scheduler-guide/,CAN,3,133,8.3
+how to schedule a meeting,https://example.com/blog/meeting-scheduler-guide/,AUS,3,133,8.4
+meeting scheduling tips,https://example.com/blog/meeting-scheduler-guide/,USA,5,744,17.4
+meeting scheduling tips,https://example.com/blog/meeting-scheduler-guide/,GBR,2,330,16.0
+meeting scheduling tips,https://example.com/blog/meeting-scheduler-guide/,IND,1,248,16.5
+meeting scheduling tips,https://example.com/blog/meeting-scheduler-guide/,CAN,1,165,16.9
+meeting scheduling tips,https://example.com/blog/meeting-scheduler-guide/,AUS,1,165,16.6
+best meeting scheduler app,https://example.com/blog/meeting-scheduler-guide/,USA,1,221,11.5
+best meeting scheduler app,https://example.com/blog/meeting-scheduler-guide/,GBR,0,98,12.2
+best meeting scheduler app,https://example.com/blog/meeting-scheduler-guide/,IND,0,73,11.3
+best meeting scheduler app,https://example.com/blog/meeting-scheduler-guide/,CAN,0,49,12.6
+best meeting scheduler app,https://example.com/blog/meeting-scheduler-guide/,AUS,0,49,12.7
+time zone meeting planner,https://example.com/blog/time-zone-meeting-planner/,USA,3,394,13.6
+time zone meeting planner,https://example.com/blog/time-zone-meeting-planner/,GBR,1,175,12.1
+time zone meeting planner,https://example.com/blog/time-zone-meeting-planner/,IND,1,131,12.2
+time zone meeting planner,https://example.com/blog/time-zone-meeting-planner/,CAN,0,87,12.5
+time zone meeting planner,https://example.com/blog/time-zone-meeting-planner/,AUS,0,87,13.4
+meeting time across time zones,https://example.com/blog/time-zone-meeting-planner/,USA,17,442,5.7
+meeting time across time zones,https://example.com/blog/time-zone-meeting-planner/,GBR,7,196,5.9
+meeting time across time zones,https://example.com/blog/time-zone-meeting-planner/,IND,5,147,6.5
+meeting time across time zones,https://example.com/blog/time-zone-meeting-planner/,CAN,3,98,5.2
+meeting time across time zones,https://example.com/blog/time-zone-meeting-planner/,AUS,3,98,6.1
+world clock meeting planner,https://example.com/blog/time-zone-meeting-planner/,USA,3,152,9.3
+world clock meeting planner,https://example.com/blog/time-zone-meeting-planner/,GBR,1,67,10.3
+world clock meeting planner,https://example.com/blog/time-zone-meeting-planner/,IND,1,50,9.4
+world clock meeting planner,https://example.com/blog/time-zone-meeting-planner/,CAN,0,33,8.8
+world clock meeting planner,https://example.com/blog/time-zone-meeting-planner/,AUS,0,33,9.3
+team availability calendar,https://example.com/blog/team-availability-calendar/,USA,4,522,10.4
+team availability calendar,https://example.com/blog/team-availability-calendar/,GBR,1,232,11.4
+team availability calendar,https://example.com/blog/team-availability-calendar/,IND,1,174,11.6
+team availability calendar,https://example.com/blog/team-availability-calendar/,CAN,0,116,10.0
+team availability calendar,https://example.com/blog/team-availability-calendar/,AUS,0,116,10.0
+see team availability,https://example.com/blog/team-availability-calendar/,USA,9,568,9.2
+see team availability,https://example.com/blog/team-availability-calendar/,GBR,4,252,8.8
+see team availability,https://example.com/blog/team-availability-calendar/,IND,3,189,10.2
+see team availability,https://example.com/blog/team-availability-calendar/,CAN,2,126,10.4
+see team availability,https://example.com/blog/team-availability-calendar/,AUS,2,126,9.8
+shared team calendar,https://example.com/blog/team-availability-calendar/,USA,5,744,15.8
+shared team calendar,https://example.com/blog/team-availability-calendar/,GBR,2,331,16.9
+shared team calendar,https://example.com/blog/team-availability-calendar/,IND,1,248,15.7
+shared team calendar,https://example.com/blog/team-availability-calendar/,CAN,1,165,15.7
+shared team calendar,https://example.com/blog/team-availability-calendar/,AUS,1,165,16.0
+booking page examples,https://example.com/blog/booking-page-examples/,USA,2,106,9.4
+booking page examples,https://example.com/blog/booking-page-examples/,GBR,1,47,8.7
+booking page examples,https://example.com/blog/booking-page-examples/,IND,0,35,7.6
+booking page examples,https://example.com/blog/booking-page-examples/,CAN,0,23,7.9
+booking page examples,https://example.com/blog/booking-page-examples/,AUS,0,23,8.2
+online booking page,https://example.com/blog/booking-page-examples/,USA,4,508,13.3
+online booking page,https://example.com/blog/booking-page-examples/,GBR,1,226,13.8
+online booking page,https://example.com/blog/booking-page-examples/,IND,1,169,13.6
+online booking page,https://example.com/blog/booking-page-examples/,CAN,0,113,14.7
+online booking page,https://example.com/blog/booking-page-examples/,AUS,0,113,13.4
+appointment booking page design,https://example.com/blog/booking-page-examples/,USA,22,455,5.5
+appointment booking page design,https://example.com/blog/booking-page-examples/,GBR,10,202,4.6
+appointment booking page design,https://example.com/blog/booking-page-examples/,IND,7,151,5.3
+appointment booking page design,https://example.com/blog/booking-page-examples/,CAN,5,101,4.2
+appointment booking page design,https://example.com/blog/booking-page-examples/,AUS,5,101,5.7
+reduce no shows,https://example.com/blog/reduce-no-shows/,USA,2,286,12.0
+reduce no shows,https://example.com/blog/reduce-no-shows/,GBR,1,127,11.8
+reduce no shows,https://example.com/blog/reduce-no-shows/,IND,0,95,13.0
+reduce no shows,https://example.com/blog/reduce-no-shows/,CAN,0,63,13.4
+reduce no shows,https://example.com/blog/reduce-no-shows/,AUS,0,63,13.1
+appointment reminder text,https://example.com/blog/reduce-no-shows/,USA,4,525,17.1
+appointment reminder text,https://example.com/blog/reduce-no-shows/,GBR,1,233,17.6
+appointment reminder text,https://example.com/blog/reduce-no-shows/,IND,1,175,17.2
+appointment reminder text,https://example.com/blog/reduce-no-shows/,CAN,0,116,16.6
+appointment reminder text,https://example.com/blog/reduce-no-shows/,AUS,0,116,16.0
+scheduler pricing,https://example.com/pricing/,USA,7,465,9.9
+scheduler pricing,https://example.com/pricing/,GBR,3,207,9.9
+scheduler pricing,https://example.com/pricing/,IND,2,155,9.8
+scheduler pricing,https://example.com/pricing/,CAN,1,103,9.8
+scheduler pricing,https://example.com/pricing/,AUS,1,103,10.7
+calendar sync not working,https://example.com/blog/calendar-sync-tips/,USA,2,333,13.6
+calendar sync not working,https://example.com/blog/calendar-sync-tips/,GBR,1,148,12.2
+calendar sync not working,https://example.com/blog/calendar-sync-tips/,IND,0,111,12.7
+calendar sync not working,https://example.com/blog/calendar-sync-tips/,CAN,0,74,13.4
+calendar sync not working,https://example.com/blog/calendar-sync-tips/,AUS,0,74,12.3
+sync two calendars,https://example.com/blog/calendar-sync-tips/,USA,2,368,13.4
+sync two calendars,https://example.com/blog/calendar-sync-tips/,GBR,1,163,13.4
+sync two calendars,https://example.com/blog/calendar-sync-tips/,IND,0,122,14.5
+sync two calendars,https://example.com/blog/calendar-sync-tips/,CAN,0,81,14.1
+sync two calendars,https://example.com/blog/calendar-sync-tips/,AUS,0,81,13.0
+remote team rituals,https://example.com/blog/remote-team-rituals/,USA,9,324,7.8
+remote team rituals,https://example.com/blog/remote-team-rituals/,GBR,4,144,7.2
+remote team rituals,https://example.com/blog/remote-team-rituals/,IND,3,108,6.6
+remote team rituals,https://example.com/blog/remote-team-rituals/,CAN,2,72,7.0
+remote team rituals,https://example.com/blog/remote-team-rituals/,AUS,2,72,6.1
+interview scheduling template,https://example.com/blog/interview-scheduling/,USA,23,339,5.2
+interview scheduling template,https://example.com/blog/interview-scheduling/,GBR,10,151,3.6
+interview scheduling template,https://example.com/blog/interview-scheduling/,IND,7,113,5.0
+interview scheduling template,https://example.com/blog/interview-scheduling/,CAN,5,75,3.3
+interview scheduling template,https://example.com/blog/interview-scheduling/,AUS,5,75,3.6
+group poll for meeting time,https://example.com/features/group-polls/,USA,4,220,9.6
+group poll for meeting time,https://example.com/features/group-polls/,GBR,1,97,8.5
+group poll for meeting time,https://example.com/features/group-polls/,IND,1,73,8.7
+group poll for meeting time,https://example.com/features/group-polls/,CAN,0,48,9.0
+group poll for meeting time,https://example.com/features/group-polls/,AUS,0,48,9.6
+automatic meeting reminders,https://example.com/features/reminders/,USA,6,265,9.1
+automatic meeting reminders,https://example.com/features/reminders/,GBR,2,118,8.9
+automatic meeting reminders,https://example.com/features/reminders/,IND,2,88,8.6
+automatic meeting reminders,https://example.com/features/reminders/,CAN,1,59,8.9
+automatic meeting reminders,https://example.com/features/reminders/,AUS,1,59,7.7
